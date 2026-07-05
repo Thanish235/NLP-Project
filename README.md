@@ -1,4 +1,4 @@
-AI Research Paper Assistant (NLP Project)
+AI Research Powered Intelligent System
 
 An end-to-end NLP pipeline that  **semantically searches, summarizes, and extracts structured entities** from a large collection of Machine Learning research papers (arXiv abstracts). Instead of just keyword-matching titles, this project understands the *meaning* of a query and returns relevant papers along with an auto-generated summary, extracted keywords, and named entities like models, datasets, and metrics.
 
